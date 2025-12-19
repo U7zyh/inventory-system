@@ -1,0 +1,8 @@
+{
+  "name": "Copy of OmniSense Inventory",
+  "description": "A futuristic, AI-driven inventory management system featuring AR overlays, voice commands, predictive analytics, and instant onboarding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
